@@ -14,7 +14,8 @@ client (Anthropic / Chat / Responses / Gemini)  ->  airmate  ->  Anthropic, Open
 ## Quick start
 
 ```bash
-cargo install airmate
+# airmate is not on crates.io, so install it from the repository. The package name is required.
+cargo install --git https://github.com/rust-works/airmate airmate
 
 # One upstream needs no config file:
 export AIRMATE_UPSTREAM_URL=https://api.fireworks.ai/inference
