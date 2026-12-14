@@ -21,7 +21,7 @@ jobs:
     - uses: dtolnay/rust-toolchain@stable
     - uses: Swatinem/rust-cache@v2
     - name: Restore the baseline
-      uses: actions/cache/restore@v4
+      uses: actions/cache/restore@v6
       with:
         path: perf-baseline.json
         key: perf-baseline-${{ github.run_id }}
@@ -34,7 +34,7 @@ jobs:
     - name: Keep the numbers
       run: mv perf-current.json perf-baseline.json
     - name: Save the baseline
-      uses: actions/cache/save@v4
+      uses: actions/cache/save@v6
       with:
         path: perf-baseline.json
         key: perf-baseline-${{ github.run_id }}
