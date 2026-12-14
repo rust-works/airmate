@@ -154,7 +154,7 @@ jobs:
         version="${GITHUB_REF_NAME#v}"
         image="ghcr.io/${GITHUB_REPOSITORY,,}"
         echo "list=$image:$version,$image:latest" >> "$GITHUB_OUTPUT"
-    - uses: docker/build-push-action@v6
+    - uses: docker/build-push-action@v7
       with:
         context: .
         push: true
