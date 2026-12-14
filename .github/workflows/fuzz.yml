@@ -31,7 +31,7 @@ jobs:
     - uses: Swatinem/rust-cache@v2
       with:
         workspaces: fuzz
-    - uses: taiki-e/install-action@v2.87.27
+    - uses: taiki-e/install-action@v2.90.19
       with:
         tool: cargo-fuzz
     - name: Fuzz
